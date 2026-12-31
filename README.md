@@ -62,4 +62,8 @@ These use sample data.
 |---|---|---|
 | ![Speed](screenshots/phone-speed.png) | ![Shortcuts](screenshots/phone-shortcuts.png) | ![Ask Claude](screenshots/phone-ask-claude.png) |
 
+## Licence
+
+Sidekick, including everything of its own in Sidekick.zip, is free to use, change and share under the [MIT licence](LICENSE). Python, psutil and Android Platform-Tools, which Setup downloads, have their own licences.
+
 Sidekick is an independent project. It isn't made or endorsed by Anthropic, Google or Microsoft.
